@@ -1,0 +1,6 @@
+{
+  "name": "Multibase Calculator 100+",
+  "description": "Offline scientific calculator and arbitrary-precision number-base converter supporting standard bases 2-36, bijective bases 2-36, balanced ternary, Base DEL, and 100+ mathematical symbols.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
